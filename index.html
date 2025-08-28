@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🛍️ E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <main>
+    <h1>🛒 Product Store</h1>
+    <div id="product-list">Loading products...</div>
+  </main>
+
+  <div id="cart">
+    <h2>🛍️ Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: ₹<span id="cart-total">0</span></p>
+    
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div id="product-modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">×</span>
+      <img id="modal-img" src="" alt="">
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+      <p>Price: ₹<span id="modal-price"></span></p>
+      <button id="modal-add-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  
+
+  <script src = "script.js"> </script>
+
+    
+</body>
+</html>
